@@ -25,6 +25,8 @@ src/
 ```
 Import aliases (`~components`, `~pages`, `~store`, `~theme`, `~types`, `~utils`, `~assets`) are defined in both `babel.config.js` and `tsconfig.json` — keep them in sync.
 
+`docs/app/` = **how the app works, as built**: app → sections → pages, shown on Seawall's Docs tab (format: `docs/app-docs.md` in the Seawall repo). When a change alters what a page says, update that page in the same commit.
+
 ## Brand
 The app is for Lenny's dad: **blue `#0327C7` and yellow `#FFC10C` are his brand** (`BRAND_BLUE` / `BRAND_YELLOW` in `theme/Theme.ts`). Yellow = main buttons, progress, active tab; blue = links/icons and the Today hero card. Keep them in any redesign. App icon art must stay centred (ring centre at 512,512 of 1024).
 
